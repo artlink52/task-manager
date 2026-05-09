@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  auth-service:
+    build: ./auth-service
+    ports:
+      - "50051:50051"
+
+  task-service:
+    build: ./task-service
+    ports:
+      - "50052:50052"
+
+  stats-service:
+    build: ./stats-service
+    ports:
+      - "50053:50053"

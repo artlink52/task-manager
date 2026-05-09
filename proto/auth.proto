@@ -1,0 +1,5 @@
+syntax = "proto3";
+
+package auth;
+
+package go_package =
